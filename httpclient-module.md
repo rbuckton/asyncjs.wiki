@@ -14,22 +14,22 @@ declare module "httpclient" {
 
 ### Exports ###
 <dl>
-  <dt>class [[Uri]]</dt>
+  <dt>class [[Uri|Uri class]]</dt>
   <dd>Represents a URI or URL</dd>
 
-  <dt>module [[QueryString]]</dt>
+  <dt>module [[QueryString|QueryString module]]</dt>
   <dd>Utilties to parse and stringify a querystring</dd>
 
-  <dt>class [[HttpRequest]]</dt>
+  <dt>class [[HttpRequest|HttpRequest class]]</dt>
   <dd>Information about an HTTP request</dd>
 
-  <dt>class [[HttpResponse]]</dt>
+  <dt>class [[HttpResponse|HttpResponse class]]</dt>
   <dd>Information about an HTTP response</dd>
 
-  <dt>class [[HttpClient]]</dt>
+  <dt>class [[HttpClient|HttpClient class]]</dt>
   <dd>A client for making asynchronous HTTP requests</dd>
 
-  <dt>interface [[HttpError]]</dt>
+  <dt>interface [[HttpError|HttpError interface]]</dt>
   <dd>An error raised during an HTTP request</dd>
 </dl>
 
