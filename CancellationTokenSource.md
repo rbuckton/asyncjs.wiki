@@ -18,40 +18,40 @@ export class CancellationTokenSource {
 
 ### Constructors ###
 <dl>
-  <dt>new CancellationTokenSource(number, ...CancellationToken[])</dt>
+  <dt>new CancellationTokenSource(delay: number, links: ...CancellationToken[])</dt>
   <dd>Creates a new <strong>CancellationTokenSource</strong> that cancels after the supplied delay, optionally linked to one or more tokens</dd>
 
-  <dt>new CancellationTokenSource(number, CancellationToken[])</dt>
+  <dt>new CancellationTokenSource(delay: number, links: CancellationToken[])</dt>
   <dd>Creates a new <strong>CancellationTokenSource</strong> that cancels after the supplied delay, optionally linked to one or more tokens</dd>
 
-  <dt>new CancellationTokenSource(...CancellationToken[])</dt>
+  <dt>new CancellationTokenSource(links: ...CancellationToken[])</dt>
   <dd>Creates a new <strong>CancellationTokenSource</strong>, optionally linked to one or more tokens</dd>
 
-  <dt>new CancellationTokenSource(CancellationToken[])</dt>
+  <dt>new CancellationTokenSource(links: CancellationToken[])</dt>
   <dd>Creates a new <strong>CancellationTokenSource</strong>, optionally linked to one or more tokens</dd>
 </dl>
 
 ### Properties ###
 <dl>
-  <dt>canceled</dt>
+  <dt>canceled: boolean</dt>
   <dd>Gets a value indicating whether the token has received a cancellation signal.</dd>
 
-  <dt>reason</dt>
+  <dt>reason: any</dt>
   <dd>Gets the reason for cancellation, if one was supplied.</dd>
 
-  <dt>token</dt>
+  <dt>token: CancellationToken</dt>
   <dd>Gets the [[CancellationToken]] for this source.</dd>
 </dl>
 
 ### Methods ###
 <dl>
-  <dt>cancel(any?)</dt>
+  <dt>cancel(reason: any?): void</dt>
   <dd>Signals the source is canceled.</dd>
 
-  <dt>cancelAfter(number, any?)</dt>
+  <dt>cancelAfter(delay: number, reason: any?): void</dt>
   <dd>Signals the source is canceled after a delay</dd>
 
-  <dt>close()</dt>
+  <dt>close(): void</dt>
   <dd>Closes the <strong>CancellationTokenSource</strong>, preventing any future cancellation signal.</dd>
 </dl>
 
