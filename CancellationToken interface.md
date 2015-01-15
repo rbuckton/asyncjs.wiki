@@ -25,7 +25,7 @@ export interface CancellationToken {
   <dd>Throws an `Error` if the token has received a cancellation signal.</dd>
 
   <dt>register(Function)</dt>
-  <dd>Registers a callback used to perform additional cleanup when the token is canceled, and returns a [[CancellationRegistration]] that can be used to unregister the callback.</dd>
+  <dd>Registers a callback used to perform additional cleanup when the token is canceled, and returns a [[CancellationRegistration|CancellationRegistration interface]] that can be used to unregister the callback.</dd>
 </dl>
 
 ### Requirements ###
@@ -34,5 +34,5 @@ export interface CancellationToken {
 * **Library:** cancellation.ts
 
 ### See Also ###
-* [[CancellationTokenSource]]
-* [[CancellationRegistration]]
+* [[CancellationTokenSource|CancellationTokenSource class]]
+* [[CancellationRegistration|CancellationRegistration interface]]
