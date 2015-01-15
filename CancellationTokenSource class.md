@@ -40,7 +40,7 @@ export class CancellationTokenSource {
   <dd>Gets the reason for cancellation, if one was supplied.</dd>
 
   <dt>token</dt>
-  <dd>Gets the [[CancellationToken]] for this source.</dd>
+  <dd>Gets the [[CancellationToken|CancellationToken interface]] for this source.</dd>
 </dl>
 
 ### Methods ###
@@ -61,4 +61,4 @@ export class CancellationTokenSource {
 * **Library:** cancellation.ts
 
 ### See Also ###
-* [[CancellationToken]]
+* [[CancellationToken|CancellationToken interface]]
