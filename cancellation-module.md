@@ -18,7 +18,7 @@ declare module "cancellation" {
   <dd>A token used to receive a cancellation signal.</dd>
 
   <dt>interface [[CancellationRegistration|CancellationRegistration interface]]</dt>
-  <dd>An object used to unregister a callback delegate registered to a [[CancellationToken]].</dd>
+  <dd>An object used to unregister a callback delegate registered to a [[CancellationToken|CancellationToken interface]].</dd>
 </dl>
 
 ### Imports ###
