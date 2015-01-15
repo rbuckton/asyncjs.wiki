@@ -10,10 +10,10 @@ declare module "promise" {
 
 ### Exports ###
 <dl>
-  <dt>interface [[IPromise]]&lt;T&gt;</dt>
+  <dt>interface [[IPromise|IPromise interface]]&lt;T&gt;</dt>
   <dd>Describes a compatible promise implementation.</dd>
 
-  <dt>class [[Promise]]&lt;T&gt;</dt>
+  <dt>class [[Promise|Promise class]]&lt;T&gt;</dt>
   <dd>Represents the completion of an asynchronous operation.</dd>
 </dl>
 
