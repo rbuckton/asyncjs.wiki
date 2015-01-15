@@ -32,5 +32,5 @@ export interface CancellationToken {
 * **Supported Platforms:** TBD
 
 ### See Also ###
-* [[CancellationTokenSource]] class
-* [[CancellationRegistration]] interface
+* [[CancellationTokenSource]]
+* [[CancellationRegistration]]
