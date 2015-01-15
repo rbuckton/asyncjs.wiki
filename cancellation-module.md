@@ -25,8 +25,8 @@ declare module "cancellation" {
 *none*
 
 ### Imported By ###
-* [[module "async"|async module]]
-* [[module "httpclient"|httpclient module]]
+* [[async module]]
+* [[httpclient module]]
 
 ### Requirements ###
 * **Supported Platforms:** TBD
@@ -34,4 +34,4 @@ declare module "cancellation" {
 * **Library:** cancellation.ts
 
 ### See Also ###
-* [[module "promise"|promise module]]
+* [[promise module]]
