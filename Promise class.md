@@ -1,4 +1,4 @@
-Represents the completion of an asynchronous operation
+Represents the completion of an asynchronous operation.
 
 ### Syntax ###
 ```TypeScript
@@ -19,7 +19,7 @@ export declare class Promise<T> {
 
 ### Type Parameters ###
 <dl>
- <dt>[[T|Promise]]</dt>
+ <dt>[[T|Promise class]]</dt>
  <dd>The type of the result produced by this <strong>Promise</strong>.</dd>
 </dl>
 
@@ -59,4 +59,4 @@ export declare class Promise<T> {
 * **Library:** promise.ts
 
 ### See Also ###
-* [[IPromise]]<T>
+* [[IPromise|IPromise interface]]<T>
