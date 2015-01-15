@@ -18,6 +18,6 @@ export module QueryString {
 </dl>
 
 ### Requirements ###
-* **Supported Platforms:** TBD
+* **Supported Platforms:** Browser
 * **Module:** [[httpclient|httpclient module]]
 * **Library:** httpclient.ts
