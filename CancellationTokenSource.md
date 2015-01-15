@@ -57,6 +57,8 @@ export class CancellationTokenSource {
 
 ### Requirements ###
 * **Supported Platforms:** TBD
+* **Module:** [[cancellation|cancellation module]]
+* **Library:** cancellation.ts
 
 ### See Also ###
 * [[CancellationToken]]
