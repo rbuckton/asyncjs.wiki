@@ -37,10 +37,10 @@ export declare class Promise<T> {
   <dt>static reject(any)</dt>
   <dd>Creates a Promise that is rejected with the provided reason.</dd>
 
-  <dt>static all(Promise[])</dt>
+  <dt>static all(Array)</dt>
   <dd>Creates a Promise that is resolved with an array of results when all of the provided Promises resolve, or rejected when any Promise is rejected.</dd>
 
-  <dt>static race(Promise[])</dt>
+  <dt>static race(Array)</dt>
   <dd>Creates a Promise that is resolved or rejected when any of the provided Promises are resolved or rejected.</dd>
 
   <dt>then(Function?, Function?)</dt>
