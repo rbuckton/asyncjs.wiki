@@ -12,20 +12,20 @@ export interface CancellationToken {
 
 ### Properties ###
 <dl>
-  <dt>canceled: boolean</dt>
+  <dt>canceled</dt>
   <dd>Gets a value indicating whether the token has received a cancellation signal.</dd>
 
-  <dt>reason: any</dt>
+  <dt>reason</dt>
   <dd>Gets the reason for cancellation, if one was supplied.</dd>
 </dl>
 
 ### Methods ###
 <dl>
-  <dt>throwIfCancelled(): void</dt>
+  <dt>throwIfCancelled()</dt>
   <dd>Throws an `Error` if the token has received a cancellation signal.</dd>
 
-  <dt>register(callback: (reason: any) => void): CancellationRegistration</dt>
-  <dd>Requests a callback when the token receives a cancellation signal, to perform additional cleanup.</dd>
+  <dt>register(callback: Function)</dt>
+  <dd>Registers a callback used to perform additional cleanup when the token is canceled, and returns a [[CancellationRegistration]] that can be used to unregister the callback.</dd>
 </dl>
 
 ### Requirements ###
