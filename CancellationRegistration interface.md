@@ -19,4 +19,4 @@ export interface CancellationRegistration {
 * **Library:** cancellation.ts
 
 ### See Also ###
-* [[CancellationToken]]
+* [[CancellationToken|CancellationToken interface]]
