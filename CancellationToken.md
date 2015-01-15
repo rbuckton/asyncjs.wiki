@@ -10,9 +10,6 @@ export interface CancellationToken {
 }
 ```
 
-### Constructors ###
-*none*
-
 ### Properties ###
 <dl>
   <dt>`canceled` property</dt>
