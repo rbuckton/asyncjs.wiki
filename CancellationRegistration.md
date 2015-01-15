@@ -9,7 +9,7 @@ export interface CancellationRegistration {
 
 ### Methods ###
 <dl>
-  <dt>unregister(): void</dt>
+  <dt>unregister()</dt>
   <dd>Unregisters the callback.</dd>
 </dl>
 
