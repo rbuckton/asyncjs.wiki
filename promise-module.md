@@ -18,12 +18,12 @@ declare module "promise" {
 </dl>
 
 ### Imports ###
-* [[module "task"|task module]]
+* [[task module]]
 
 ### Imported By ###
-* [[module "async"|async module]]
-* [[module "httpclient"|httpclient module]]
-* [[module "deferred"|deferred module]]
+* [[async module]]
+* [[httpclient module]]
+* [[deferred module]]
 
 ### Requirements ###
 * **Supported Platforms:** TBD
@@ -31,4 +31,4 @@ declare module "promise" {
 * **Library:** promise.ts
 
 ### See Also ###
-* [[module "cancellation"|cancellation module]]
+* [[cancellation module]]
