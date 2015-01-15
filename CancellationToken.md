@@ -24,7 +24,7 @@ export interface CancellationToken {
   <dt>throwIfCancelled()</dt>
   <dd>Throws an `Error` if the token has received a cancellation signal.</dd>
 
-  <dt>register(callback: Function)</dt>
+  <dt>register(Function)</dt>
   <dd>Registers a callback used to perform additional cleanup when the token is canceled, and returns a [[CancellationRegistration]] that can be used to unregister the callback.</dd>
 </dl>
 
