@@ -1,0 +1,20 @@
+An object used to unregister a callback delegate registered to a [[CancellationToken]].
+
+### Syntax ###
+```js
+export interface CancellationRegistration {
+  unregister(): void;
+}
+```
+
+### Methods ###
+<dl>
+  <dt>unregister(): void</dt>
+  <dd>Unregisters the callback.</dd>
+</dl>
+
+### Requirements ###
+* **Supported Platforms:** TBD
+
+### See Also ###
+* [[CancellationToken]]
