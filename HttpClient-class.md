@@ -93,4 +93,4 @@ export class HttpClient {
 * [[HttpRequest|HttpRequest class]]
 * [[HttpResponse|HttpResponse class]]
 * [[Promise|Promise class]]
-* [[CancellationToken|CancellationToken class]]
+* [[CancellationToken|CancellationToken interface]]
