@@ -11,13 +11,13 @@ declare module "cancellation" {
 
 ### Exports ###
 <dl>
-  <dt>class [[CancellationTokenSource]]</dt>
+  <dt>class [[CancellationTokenSource|CancellationTokenSource class]]</dt>
   <dd>A source for cancellation.</dd>
 
-  <dt>interface [[CancellationToken]]</dt>
+  <dt>interface [[CancellationToken|CancellationToken interface]]</dt>
   <dd>A token used to receive a cancellation signal.</dd>
 
-  <dt>interface [[CancellationRegistration]]</dt>
+  <dt>interface [[CancellationRegistration|CancellationRegistration interface]]</dt>
   <dd>An object used to unregister a callback delegate registered to a [[CancellationToken]].</dd>
 </dl>
 
