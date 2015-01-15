@@ -18,16 +18,16 @@ export class CancellationTokenSource {
 
 ### Constructors ###
 <dl>
-  <dt>CancellationTokenSource(number, ...CancellationToken[])</dt>
+  <dt>`new CancellationTokenSource(number, ...CancellationToken[])`</dt>
   <dd>Creates a new <strong>CancellationTokenSource</strong> that cancels after the supplied delay, optionally linked to one or more tokens</dd>
 
-  <dt>CancellationTokenSource(number, CancellationToken[])</dt>
+  <dt>`new CancellationTokenSource(number, CancellationToken[])`</dt>
   <dd>Creates a new <strong>CancellationTokenSource</strong> that cancels after the supplied delay, optionally linked to one or more tokens</dd>
 
-  <dt>CancellationTokenSource(...CancellationToken[])</dt>
+  <dt>`new CancellationTokenSource(...CancellationToken[])`</dt>
   <dd>Creates a new <strong>CancellationTokenSource</strong>, optionally linked to one or more tokens</dd>
 
-  <dt>CancellationTokenSource(CancellationToken[])</dt>
+  <dt>`new CancellationTokenSource(CancellationToken[])`</dt>
   <dd>Creates a new <strong>CancellationTokenSource</strong>, optionally linked to one or more tokens</dd>
 </dl>
 
