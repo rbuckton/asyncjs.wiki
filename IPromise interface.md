@@ -9,7 +9,7 @@ export interface IPromise<T> {
 
 ### Type Parameters ###
 <dl>
-  <dt>[[T|IPromise]]</dt>
+  <dt>[[T|IPromise interface]]</dt>
   <dd>The type of the result produced by the underlying promise implementation.</dd>
 </dl>
 
@@ -28,4 +28,4 @@ export interface IPromise<T> {
 * **Library:** promise.ts
 
 ### See Also ###
-* [[Promise]]
+* [[Promise|Promise class]]
