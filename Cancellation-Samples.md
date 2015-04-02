@@ -1,6 +1,4 @@
 ```JavaScript
-import { CancellationToken, CancellationTokenSource } from 'async-coord';
-
 // if canceled, leaves Promise in a forever pending state.
 function delay(ms: number, token = CancellationToken.none) {
   return new Promise<void>(resolve => {
