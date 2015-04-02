@@ -3,7 +3,7 @@
 function delay(ms: number, token = CancellationToken.none) {
   return new Promise<void>(resolve => {
     let reg = token.register(() => { clearTimeout(handle); });
-    var handle = setTimeout(() => { reg.unregister(); resolve(); }, ms);
+    let handle = setTimeout(() => { reg.unregister(); resolve(); }, ms);
   });
 }
 
@@ -11,7 +11,7 @@ function delay(ms: number, token = CancellationToken.none) {
 function fetch(url, token = CancellationToken.none) {
   return new Promise<string>((resolve, reject) => {
     let reg = token.register((reason) => { xhr.abort(); reject(reason); });
-    var xhr = new XMLHttpRequest();
+    let xhr = new XMLHttpRequest();
     xhr.onload = () => { reg.unregister(); resolve(xhr.responseText); };
     xhr.onerror = () => { reg.unregister(); reject(xhr.statusText); };
     xhr.open("GET", url);
